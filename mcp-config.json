@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "token-metrics": {
+      "command": "npx",
+      "args": ["-y", "@token-metrics-ai/mcp@latest"],
+      "env": {
+        "TOKEN_METRICS_API_KEY": "tm-99357d77-c3a6-4109-9bd0-356af3e37cb6"
+      }
+    }
+  }
+}

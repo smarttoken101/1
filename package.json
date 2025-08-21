@@ -1,0 +1,16 @@
+{
+  "name": "tokenmetrics-mcp",
+  "version": "1.0.0",
+  "description": "TokenMetrics MCP Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx -y @token-metrics-ai/mcp@latest"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.60.0",
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "@token-metrics-ai/mcp": "^1.0.0",
+    "axios": "^0.21.1",
+    "dotenv": "^17.2.1"
+  }
+}
